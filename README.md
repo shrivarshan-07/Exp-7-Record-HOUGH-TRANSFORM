@@ -51,6 +51,10 @@ Display the input image, grayscale image, Canny edge detection output, and final
 ## Program
 
 ```python
+# Exp-7 - Hough Transform
+### Designed By : Shrivarshan P G
+### Register No : 212225240146
+
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
